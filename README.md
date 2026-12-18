@@ -4,7 +4,7 @@ A Python tool that scans Linux SSH login logs and finds which IP addresses are t
 
 I'm a cybersecurity and information assurance student, and I'm building this project step by step to learn Python and log analysis.
 
-
+<img width="842" height="514" alt="screenshot" src="https://github.com/user-attachments/assets/73f559ad-7dbf-4ae1-9cc1-80427e979009" />
 ## What it does
 
 - Reads a Linux SSH log file (`auth.log`) line by line
